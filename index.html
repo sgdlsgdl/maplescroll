@@ -1,26 +1,21 @@
-<!DOCTYPE html>
-<html lang="zh-cn">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World</title>
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            background: #f5f5f5;
-            font-family: 'Segoe UI', Arial, sans-serif;
-        }
-        h1 {
-            color: #2d8cf0;
-            font-size: 3rem;
-        }
-    </style>
-</head>
-<body>
-    <h1>Hello, World!</h1>
-</body>
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>卷軸強化策略優化器</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Ctext y='1em' font-size='96'%3E%F0%9F%93%9D%3C/text%3E%3C/svg%3E" />
+    <meta name="description" content="根據成功機率、次數與成本，搜索卷軸使用的最優停手策略，並計算期望成本與成功機率。" />
+  </head>
+  <body class="bg-slate-50 text-slate-800">
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel" data-presets="env,react" src="./src/sim.js"></script>
+    <script type="text/babel" data-presets="env,react" src="./src/app.jsx"></script>
+  </body>
 </html>
